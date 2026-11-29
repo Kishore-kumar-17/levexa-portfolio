@@ -18,10 +18,12 @@
   --c-fg-2: 51 65 85;      /* body text */
   --c-fg-3: 71 85 105;     /* secondary text (7.5:1 on white) */
   --c-line: 231 229 228;   /* borders */
-  --c-accent: 200 138 26;  /* icons, rules, rings */
+  --c-accent: 254 176 5;   /* #FEB005: underlines, circles, rules, icons (graphics, not text) */
   --c-wordmark: 233 228 218;
-  --gold-ink: #8A5F0E;     /* gold text, normal size: 5.3:1 on cream */
-  --gold-deep: #A87512;    /* gold text, 24px+: 3.8:1 on cream */
+  --gold-ink: #04162A;     /* amber can't be read as text on cream, so emphasised text is navy */
+  --gold-deep: #04162A;
+  --hl-color: #04162A;     /* .hl highlighted words: navy with an amber marker stroke */
+  --hl-mark: #FEB005;
   --focus-ring: #04162A;
   --show-light: inline;    /* which logo file is visible (see .only-light / .only-navy) */
   --show-navy: none;
@@ -40,6 +42,8 @@
   --c-wordmark: 221 216 206;
   --gold-ink: #FEB005;     /* 9.8:1 on navy */
   --gold-deep: #FEB005;
+  --hl-color: #FEB005;     /* on navy, highlighted words are simply amber */
+  --hl-mark: transparent;
   --focus-ring: #FEB005;
   --show-light: none;
   --show-navy: inline;
@@ -60,8 +64,8 @@
   --color-navy: #04162A;
   --color-navy-dark: #040E1B;
   --color-navy-border: #E2E8F0;
-  --color-gold: #F5A900;
-  --color-gold-hover: #E59B00;
+  --color-gold: #FEB005;
+  --color-gold-hover: #FFC53D;
   --color-gold-light: #FFC033;
   --color-white: #FFFFFF;
   --color-text-primary: #04162A;
@@ -94,7 +98,7 @@
 
   /* Custom selection */
   ::selection {
-    background-color: #F5A900;
+    background-color: #FEB005;
     color: #04162A;
   }
 
@@ -156,6 +160,20 @@
   from { transform: translateY(100%); opacity: 0; }
 }
 
+/* Highlighted words in headings: navy + amber marker on cream, amber on navy */
+.hl {
+  color: var(--hl-color);
+  background-image: linear-gradient(
+    to top,
+    transparent 0.06em,
+    var(--hl-mark) 0.06em,
+    var(--hl-mark) 0.36em,
+    transparent 0.36em
+  );
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 /* Home intro (IntroReveal): until it takes over, a plain page-coloured veil covers everything
    below the header. The class is only ever added by the <head> script, which also removes it
    as a fallback, so content can never stay hidden. */
@@ -205,5 +223,5 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #F5A900;
+  background: #FEB005;
 }

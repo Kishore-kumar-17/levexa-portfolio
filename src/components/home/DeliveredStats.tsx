@@ -42,7 +42,7 @@ export const DeliveredStats: React.FC = () => (
       <div className="text-center">
         <Eyebrow>The proof</Eyebrow>
         <h2 className="type-h2">We have delivered</h2>
-        <p className="mt-4 text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight text-gold-deep font-display">
+        <p className="mt-4 text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tight hl font-display">
           {reelTotals.views}
         </p>
         <p className="mt-3 text-xl sm:text-2xl text-fg-2">content views and counting</p>

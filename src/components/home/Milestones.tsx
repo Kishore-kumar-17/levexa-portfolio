@@ -36,7 +36,7 @@ export const Milestones: React.FC = () => (
           return (
             <div key={item.label} className="flex flex-col items-center">
               <Icon className="w-9 h-9 text-accent mb-4" aria-hidden="true" />
-              <dd className="text-5xl sm:text-6xl font-extrabold tracking-tight font-display text-gold-deep">{item.value}</dd>
+              <dd className="text-5xl sm:text-6xl font-extrabold tracking-tight font-display hl">{item.value}</dd>
               <dt className="mt-3 text-base text-fg-2">{item.label}</dt>
             </div>
           );

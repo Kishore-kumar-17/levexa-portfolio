@@ -32,7 +32,7 @@ export const WhatsAppFloatingButton: React.FC = () => {
       aria-label="WhatsApp us"
       aria-hidden={footerVisible || undefined}
       tabIndex={footerVisible ? -1 : undefined}
-      className={`fixed z-40 bottom-4 right-4 sm:bottom-6 sm:right-6 print:hidden group flex items-center gap-2.5 sm:gap-3 rounded-full bg-white border border-stone-200 py-1.5 pl-1.5 pr-4 sm:pr-5 shadow-[0_8px_24px_rgba(7,25,47,0.28)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C88A1A] focus-visible:ring-offset-2 ${
+      className={`fixed z-40 bottom-4 right-4 sm:bottom-6 sm:right-6 print:hidden group flex items-center gap-2.5 sm:gap-3 rounded-full bg-white border border-stone-200 py-1.5 pl-1.5 pr-4 sm:pr-5 shadow-[0_8px_24px_rgba(7,25,47,0.28)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#04162A] focus-visible:ring-offset-2 ${
         footerVisible ? "opacity-0 translate-y-6 pointer-events-none" : "opacity-100"
       }`}
     >

@@ -10,6 +10,7 @@ import { GetStartedBox } from "@/components/sections/GetStartedBox";
 import { getPost, getPosts, formatPostDate, readingMinutes, isSamplePost, type BlogBlock } from "@/data/blog";
 import { constructMetadata } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/siteUrl";
+import { DotGrid } from "@/components/ui/DotGrid";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -83,6 +84,7 @@ export default async function BlogPostPage({ params }: Props) {
       <article>
         <header data-theme="navy" className="relative isolate overflow-hidden bg-page text-fg pt-36 sm:pt-40 pb-16 sm:pb-20">
           <GoldArcs />
+          <DotGrid className="top-28 right-10" />
           <Container className="relative">
             <div className="max-w-3xl mx-auto">
               <Link

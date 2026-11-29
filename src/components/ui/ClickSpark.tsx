@@ -22,7 +22,7 @@ interface Spark {
 }
 
 export const ClickSpark: React.FC<ClickSparkProps> = ({
-  sparkColor = '#C88A1A',
+  sparkColor = '#FEB005',
   sparkSize = 10,
   sparkRadius = 20,
   sparkCount = 8,

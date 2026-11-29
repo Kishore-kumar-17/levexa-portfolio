@@ -18,8 +18,8 @@ export const FounderQuote: React.FC = () => (
         </div>
         <div>
           <blockquote className="font-display text-xl sm:text-2xl font-semibold leading-snug tracking-tight">
-            <span className="text-gold-deep">&ldquo;</span>I help businesses turn marketing into measurable revenue, with content, leads and sales
-            systems that work together.<span className="text-gold-deep">&rdquo;</span>
+            <span className="hl">&ldquo;</span>I help businesses turn marketing into measurable revenue, with content, leads and sales
+            systems that work together.<span className="hl">&rdquo;</span>
           </blockquote>
           <figcaption className="mt-3 text-base font-medium text-fg-3">Lavanya, Founder &amp; CEO, Levexa</figcaption>
         </div>

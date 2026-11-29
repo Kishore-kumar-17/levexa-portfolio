@@ -13,7 +13,7 @@ export const GetStartedBox: React.FC = () => (
         <GoldArcs />
         <div className="relative">
           <h2 className="type-h2 mb-5">
-            Wondering how to <span className="text-gold-deep">get started?</span>
+            Wondering how to <span className="hl">get started?</span>
           </h2>
           <p className="text-lg sm:text-xl text-fg-2 leading-relaxed max-w-2xl mx-auto mb-9">
             Fill in a short form and we&apos;ll get back to you within 24 business hours. On a quick call,

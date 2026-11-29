@@ -25,7 +25,7 @@ export default function GlobalError({ reset }: { error: Error & { digest?: strin
           </h1>
           <p style={{ fontSize: 18, lineHeight: 1.5, margin: "0 0 24px" }}>
             Please try again, or email us at{" "}
-            <a href="mailto:ceo.levexa@gmail.com" style={{ color: "#C88A1A" }}>
+            <a href="mailto:ceo.levexa@gmail.com" style={{ color: "#04162A", textDecoration: "underline" }}>
               ceo.levexa@gmail.com
             </a>
             .

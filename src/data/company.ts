@@ -15,7 +15,7 @@ export const companyConfig = {
   },
 
   socials: {
-    whatsapp: "https://wa.me/918220976712",
+    whatsapp: "https://wa.me/917708331925",
     // Pre-filled first message for the floating "Talk with us" button
     whatsappGreeting: "Hi Levexa, I'd like to talk about growing my business.",
     instagram: "https://www.instagram.com/levelupwith_lavanya/",
@@ -25,7 +25,7 @@ export const companyConfig = {
 
   brandColors: {
     navy: "#04162A",
-    gold: "#F5A900",
+    gold: "#FEB005",
     white: "#FFFFFF",
     coolGray: "#F4F6F9",
     mutedGray: "#AAB5C5",

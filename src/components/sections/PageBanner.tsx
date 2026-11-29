@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { GoldArcs } from "@/components/ui/GoldArcs";
+import { DotGrid } from "@/components/ui/DotGrid";
 
 interface PageBannerProps {
   title: React.ReactNode;
@@ -23,6 +24,7 @@ export const PageBanner: React.FC<PageBannerProps> = ({ title, subtitle, ctaLabe
       aria-hidden="true"
     />
     <GoldArcs />
+    <DotGrid className="top-28 right-10" />
     <Container className="relative">
       <div className="max-w-4xl mx-auto text-center">
         <h1 className="type-display mb-6">{title}</h1>

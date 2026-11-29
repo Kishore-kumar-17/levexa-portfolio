@@ -117,7 +117,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                   <span>{item.label}</span>
                   <ArrowRight
                     className={`w-4 h-4 transition-transform ${
-                      isActive ? "text-gold-700" : "text-fg-3"
+                      isActive ? "text-fg" : "text-fg-3"
                     }`}
                   />
                 </Link>

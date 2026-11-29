@@ -34,17 +34,17 @@ const config: Config = {
           borderDark: "#163354",
         },
         gold: {
-          DEFAULT: "#F5A900",
+          DEFAULT: "#FEB005",
           50: "#FFF8EB",
           100: "#FEF0CE",
           200: "#FDE09C",
           300: "#FCCF6A",
           400: "#FBBF38",
-          500: "#F5A900",
+          500: "#FEB005",
           600: "#D99300",
           700: "#B37600",
           800: "#8D5A00",
-          hover: "#E59B00",
+          hover: "#FFC53D",
           bright: "#FEB005", // brand amber from the slides: buttons, and text on navy only (9.8:1)
           // Gold for TEXT. These follow the section: darker on cream/white (WCAG AA there),
           // brand amber inside an .on-dark section. Values live in globals.css.

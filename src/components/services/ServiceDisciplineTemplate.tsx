@@ -83,6 +83,7 @@ export const ServiceDisciplineTemplate: React.FC<ServiceDisciplineTemplateProps>
       {/* 1. Breadcrumbs & Top Meta: navy hero, like the slides */}
       <section data-theme="navy" className="relative overflow-hidden bg-page text-fg pt-32 sm:pt-40 pb-16 sm:pb-24">
         <GoldArcs flip />
+        <DotGrid className="top-28 left-10" />
         <Container className="relative">
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-fg-3 mb-8">
@@ -105,7 +106,7 @@ export const ServiceDisciplineTemplate: React.FC<ServiceDisciplineTemplateProps>
 
               <h1 className="type-title mb-6">
                 <span className="text-fg">{titleLine1}</span>{" "}
-                <span className="text-gold-deep">{titleHighlight}</span>
+                <span className="hl">{titleHighlight}</span>
               </h1>
 
               <div

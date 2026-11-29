@@ -55,7 +55,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
               <span>{title}</span>{" "}
               {highlight && (
                 <span className="block sm:inline">
-                  <span className="text-gold-deep">{highlight}</span>
+                  <span className="hl">{highlight}</span>
                 </span>
               )}
             </h2>

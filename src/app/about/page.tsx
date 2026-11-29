@@ -41,7 +41,7 @@ export default function AboutPage() {
         image="/images/process/01-discovery.jpg"
         title={
           <>
-            About us? It&apos;s really about <span className="text-gold-deep">you.</span>
+            About us? It&apos;s really about <span className="hl">you.</span>
           </>
         }
         subtitle={
@@ -148,7 +148,7 @@ export default function AboutPage() {
             <div>
               <Eyebrow>Community</Eyebrow>
               <h2 className="type-h2 mb-6">
-                Join the <span className="text-gold-deep">Levexa community</span>
+                Join the <span className="hl">Levexa community</span>
               </h2>
               <p className="text-lg sm:text-xl text-fg-2 leading-relaxed mb-8">
                 Get Lavanya&apos;s practical tips on content, leads and sales, straight to your WhatsApp. If
@@ -204,7 +204,7 @@ export default function AboutPage() {
         <Container>
           <p className="text-center font-display text-2xl sm:text-3xl font-bold tracking-tight max-w-4xl mx-auto leading-snug">
             Reels scripted by Levexa have earned{" "}
-            <span className="text-gold-deep font-extrabold">{reelTotals.views}</span> views, and we&apos;re only
+            <span className="hl font-extrabold">{reelTotals.views}</span> views, and we&apos;re only
             getting started!
           </p>
         </Container>
