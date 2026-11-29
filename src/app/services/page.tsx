@@ -12,7 +12,6 @@ import { servicesData } from "@/data/services";
 import { companyConfig } from "@/data/company";
 import { constructMetadata } from "@/lib/metadata";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { DotGrid } from "@/components/ui/DotGrid";
 import { PRIMARY_CTA } from "@/data/navigation";
 
 export const metadata: Metadata = constructMetadata({
@@ -115,7 +114,6 @@ export default function ServicesPage() {
 
       {/* 4. Plans */}
       <section className="relative py-20 sm:py-24">
-        <DotGrid />
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
             <Eyebrow>Choose your path</Eyebrow>

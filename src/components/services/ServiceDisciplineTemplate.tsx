@@ -6,7 +6,6 @@ import { CTASection } from "@/components/sections/CTASection";
 import { ArrowRight, CheckCircle2, ChevronDown } from "lucide-react";
 import { ClickSpark } from "@/components/ui/ClickSpark";
 import { GoldArcs } from "@/components/ui/GoldArcs";
-import { DotGrid } from "@/components/ui/DotGrid";
 import { PRIMARY_CTA } from "@/data/navigation";
 
 export interface DeliverableDetailed {
@@ -83,7 +82,6 @@ export const ServiceDisciplineTemplate: React.FC<ServiceDisciplineTemplateProps>
       {/* 1. Breadcrumbs & Top Meta: navy hero, like the slides */}
       <section data-theme="navy" className="relative overflow-hidden bg-page text-fg pt-32 sm:pt-40 pb-16 sm:pb-24">
         <GoldArcs flip />
-        <DotGrid className="top-28 left-10" />
         <Container className="relative">
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm text-fg-3 mb-8">
@@ -161,7 +159,6 @@ export const ServiceDisciplineTemplate: React.FC<ServiceDisciplineTemplateProps>
 
       {/* 2. What's Included */}
       <section id="deliverables" className="relative py-16 lg:py-24 border-b border-line scroll-mt-24">
-        <DotGrid />
         <Container>
           <SectionIntro title="What you get" />
 

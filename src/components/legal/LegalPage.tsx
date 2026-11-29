@@ -1,7 +1,6 @@
 import React from "react";
 import { Container } from "@/components/ui/Container";
 import { GoldArcs } from "@/components/ui/GoldArcs";
-import { DotGrid } from "@/components/ui/DotGrid";
 
 interface LegalPageProps {
   title: string;
@@ -17,7 +16,6 @@ interface LegalPageProps {
 export const LegalPage: React.FC<LegalPageProps> = ({ title, highlight, effectiveDate, intro, summary, children }) => (
   <div className="relative overflow-hidden pt-24 sm:pt-28 bg-page text-fg">
     <GoldArcs />
-    <DotGrid className="top-28 right-10" />
     <section className="relative pt-8 sm:pt-12 lg:pt-16 pb-12 sm:pb-14 border-b border-line">
       <Container className="relative">
         <div className="max-w-3xl">

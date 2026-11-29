@@ -4,7 +4,6 @@ import { Quote } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Underline } from "@/components/ui/Underline";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { DotGrid } from "@/components/ui/DotGrid";
 import { TESTIMONIALS, SAMPLE_TESTIMONIALS, type Testimonial } from "@/data/testimonials";
 
 const initials = (name: string) =>
@@ -24,7 +23,6 @@ export const Testimonials: React.FC = () => {
 
   return (
     <section className="relative bg-band text-fg py-20 sm:py-24 border-t border-line/70">
-      <DotGrid />
       <Container className="relative">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-14">
           <Eyebrow>Testimonials</Eyebrow>

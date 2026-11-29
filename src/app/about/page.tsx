@@ -12,7 +12,6 @@ import { companyConfig } from "@/data/company";
 import { reelTotals } from "@/lib/reelStats";
 import { constructMetadata } from "@/lib/metadata";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { DotGrid } from "@/components/ui/DotGrid";
 import { PRIMARY_CTA } from "@/data/navigation";
 
 export const metadata: Metadata = constructMetadata({
@@ -111,7 +110,6 @@ export default function AboutPage() {
 
       {/* 3. Community + follow */}
       <section className="relative py-20 sm:py-24 border-t border-line/70">
-        <DotGrid />
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Instagram profile card */}
