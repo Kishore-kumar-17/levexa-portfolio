@@ -22,8 +22,8 @@
   --c-wordmark: 233 228 218;
   --gold-ink: #04162A;     /* amber can't be read as text on cream, so emphasised text is navy */
   --gold-deep: #04162A;
-  --hl-color: #04162A;     /* .hl highlighted words: navy with an amber marker stroke */
-  --hl-mark: #FEB005;
+  --hl-color: #FEB005;     /* .hl highlighted words: amber text (as requested; light amber on cream reads at about 1.7:1) */
+  --hl-mark: transparent;
   --focus-ring: #04162A;
   --show-light: inline;    /* which logo file is visible (see .only-light / .only-navy) */
   --show-navy: none;
@@ -160,7 +160,7 @@
   from { transform: translateY(100%); opacity: 0; }
 }
 
-/* Highlighted words in headings: navy + amber marker on cream, amber on navy */
+/* Highlighted words in headings: amber on cream and on navy */
 .hl {
   color: var(--hl-color);
   background-image: linear-gradient(
